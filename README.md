@@ -10,6 +10,13 @@ I'm an undergraduate Physics student with an interest in computing, electronics,
 
 I enjoy understanding how things work, experimenting with hardware, and using programming to solve problems.
 
+
+### 🛠️ Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,linux,vscode,git,github,arduino" />
+</p>
+
 ### 🔭 Areas of Interest
 
 - Physics: Optics, Electromagnetism, and Mathematical Physics
