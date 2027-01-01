@@ -50,6 +50,7 @@ I enjoy understanding how things work, experimenting with hardware, and using pr
 - Aerospace Engineering
 
 <br>
+<br>
 
 ### 🌱 Currently Learning
 
