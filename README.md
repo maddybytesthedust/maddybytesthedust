@@ -38,6 +38,8 @@ I enjoy understanding how things work, experimenting with hardware, and using pr
 </p>
 
 
+<br>
+
 
 <h3 align="center">⚙️ ENGINEERING INTERESTS</h3>
 - Physics: Optics, Electromagnetism, and Mathematical Physics
