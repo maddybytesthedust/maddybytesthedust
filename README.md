@@ -10,7 +10,7 @@ I'm an undergraduate Physics student with an interest in computing, electronics,
 
 I enjoy understanding how things work, experimenting with hardware, and using programming to solve problems.
 
-
+<br>
 
 ### 🛠️ Technologies & Tools
 
