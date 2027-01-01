@@ -49,11 +49,15 @@ I enjoy understanding how things work, experimenting with hardware, and using pr
 - Scientific Computing and Simulation
 - Aerospace Engineering
 
+<br>
+
 ### 🌱 Currently Learning
 
 - Improving my programming fundamentals
 - Linux and development tools
 - Embedded systems and hardware interfacing
+
+<br>
 
 ### ⚡ A Little More About Me
 
@@ -61,6 +65,8 @@ I enjoy understanding how things work, experimenting with hardware, and using pr
 - Interested in the intersection of physics, computing, and engineering.
 - Always curious about how things work under the hood.
 
+<br>
 ---
+<br>
 
 *Building, learning, and experimenting — one step at a time.*
