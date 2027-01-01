@@ -52,7 +52,8 @@ I enjoy understanding how things work, experimenting with hardware, and using pr
 <br>
 <br>
 
-### 🌱 Currently Learning
+<h3 align="center">🌱 CURRENTLY LEARNING
+</h3>
 
 - Improving my programming fundamentals
 - Linux and development tools
@@ -60,7 +61,8 @@ I enjoy understanding how things work, experimenting with hardware, and using pr
 
 <br>
 
-### ⚡ A Little More About Me
+<h3 align="center">⚡ A LITTLE MORE ABOUT ME
+</h3>
 
 - Physics major with a Computer Science minor.
 - Interested in the intersection of physics, computing, and engineering.
