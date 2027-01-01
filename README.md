@@ -19,12 +19,13 @@ I enjoy understanding how things work, experimenting with hardware, and using pr
 </p>
 
 
-### 📊 GitHub Dashboard
 
-<table>
+<h3 align="center">📊 GITHUB DASHBOARD</h3>
+
+<table align="center" width="90%">
   <tr>
     <td width="60%" align="center">
-      <img src="https://github-stats-extended.vercel.app/api?username=maddybytesthedust&show_icons=true&include_all_commits=true&title_color=F04452&icon_color=E6B85C&text_color=C9D1D9&bg_color=0D1117&border_color=8B3A3A" width="100%" alt="GitHub Statistics"/>
+      <img src="https://github-stats-extended.vercel.app/api?username=maddybytesthedust&show_icons=true&include_all_commits=true&hide=rank&title_color=F04452&icon_color=E6B85C&text_color=C9D1D9&bg_color=0D1117&border_color=8B3A3A" width="100%" alt="GitHub Statistics"/>
     </td>
     <td width="40%" align="center">
       <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=maddybytesthedust&layout=compact&langs_count=6&title_color=F04452&text_color=C9D1D9&bg_color=0D1117&border_color=8B3A3A" width="100%" alt="Top Languages"/>
@@ -33,7 +34,7 @@ I enjoy understanding how things work, experimenting with hardware, and using pr
 </table>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=maddybytesthedust&background=0D1117&border=8B3A3A&stroke=F04452&ring=E6B85C&fire=F04452&currStreakNum=E6B85C&sideNums=E6B85C&currStreakLabel=F04452&sideLabels=C9D1D9&dates=C9D1D9" width="75%" alt="GitHub Contribution Streak"/>
+  <img src="https://streak-stats.demolab.com/?user=maddybytesthedust&background=0D1117&border=8B3A3A&stroke=F04452&ring=E6B85C&fire=F04452&currStreakNum=E6B85C&sideNums=E6B85C&currStreakLabel=F04452&sideLabels=C9D1D9&dates=C9D1D9" width="85%" alt="Contribution Streak"/>
 </p>
 
 
