@@ -12,8 +12,8 @@ I enjoy understanding how things work, experimenting with hardware, and using pr
 
 <br>
 
-### 🛠️ Technologies & Tools
-
+<h3 align="center">🛠️ Technologies & Tools
+</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,c,cpp,linux,vscode,git,github,arduino" />
 </p>
