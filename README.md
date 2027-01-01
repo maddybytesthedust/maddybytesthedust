@@ -18,7 +18,7 @@ I enjoy understanding how things work, experimenting with hardware, and using pr
   <img src="https://skillicons.dev/icons?i=python,c,cpp,linux,vscode,git,github,arduino" />
 </p>
 
-
+<br>
 
 <h3 align="center">📊 GITHUB DASHBOARD</h3>
 
