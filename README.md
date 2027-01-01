@@ -36,6 +36,14 @@ I enjoy understanding how things work, experimenting with hardware, and using pr
 </p>
 
 
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=maddybytesthedust&background=0D1117&border=8B3A3A&stroke=F04452&ring=E6B85C&fire=F04452&currStreakNum=E6B85C&sideNums=E6B85C&currStreakLabel=F04452&sideLabels=C9D1D9&dates=C9D1D9"
+    alt="GitHub Contribution Streak"
+  />
+</p>
+
+
 ### 🔭 Areas of Interest
 
 - Physics: Optics, Electromagnetism, and Mathematical Physics
