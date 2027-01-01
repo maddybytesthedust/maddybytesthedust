@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**maddybytesthedust/maddybytesthedust** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Sabarno! 👋
 
-Here are some ideas to get you started:
+### Physics Undergraduate | Computer Science Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an undergraduate Physics student with an interest in computing, electronics, and engineering.
+
+I enjoy understanding how things work, experimenting with hardware, and using programming to solve problems.
+
+### 🔭 Areas of Interest
+
+- Physics: Optics, Electromagnetism, and Mathematical Physics
+- Programming: Python, C, and C++
+- Embedded Systems: ESP32 and MicroPython
+- Electronics and Circuit Design
+- Scientific Computing and Simulation
+- Aerospace Engineering
+
+### 🌱 Currently Learning
+
+- Improving my programming fundamentals
+- Linux and development tools
+- Embedded systems and hardware interfacing
+
+### ⚡ A Little More About Me
+
+- Physics major with a Computer Science minor.
+- Interested in the intersection of physics, computing, and engineering.
+- Always curious about how things work under the hood.
+
+---
+
+*Building, learning, and experimenting — one step at a time.*
