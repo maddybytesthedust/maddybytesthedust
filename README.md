@@ -1,13 +1,10 @@
 <div align="center">
 
 # Hey, I'm Sabarno! 👋
-### Physics Undergraduate | Computer Science Enthusiast
-
-<br/>
 
 <img src="assets/profile-banner.jpg" width="100%" />
 
-<br/>
+### Physics Undergraduate | Computer Science Enthusiast
 
 I'm an undergraduate Physics student with an interest in computing, electronics, and engineering.  
 I enjoy understanding how things work, experimenting with hardware, and using programming to solve problems.
@@ -18,7 +15,7 @@ I enjoy understanding how things work, experimenting with hardware, and using pr
 
 <h3 align="center">🛠️ TECHNOLOGIES AND TOOLS</h3>
 <p align="center">
-  <img src="https://skillicons.dev" />
+  <img src="https://skillicons.dev" alt="Technologies and Tools" />
 </p>
 
 <br/>
