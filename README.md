@@ -22,7 +22,7 @@ I enjoy understanding how things work, experimenting with hardware, and using pr
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=maddybytesthedust&show_icons=true&include_all_commits=true&title_color=F04452&icon_color=E6B85C&text_color=C9D1D9&bg_color=0D1117&border_color=8B3A3A"
+    src="https://github-stats-extended.vercel.app/api?username=maddybytesthedust&show_icons=true&include_all_commits=true&title_color=F04452&icon_color=E6B85C&text_color=C9D1D9&bg_color=0D1117&border_color=8B3A3A"
     alt="GitHub Statistics"
   />
 </p>
