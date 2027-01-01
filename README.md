@@ -1,8 +1,9 @@
+# Hey, I'm Sabarno! 👋
+
 <p align="center">
   <img src="assets/profile-banner.jpg" width="100%">
 </p>
 
-# Hey, I'm Sabarno! 👋
 
 ### Physics Undergraduate | Computer Science Enthusiast
 
