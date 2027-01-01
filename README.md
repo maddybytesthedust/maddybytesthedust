@@ -28,6 +28,14 @@ I enjoy understanding how things work, experimenting with hardware, and using pr
 </p>
 
 
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=maddybytesthedust&layout=compact&langs_count=6&title_color=F04452&text_color=C9D1D9&bg_color=0D1117&border_color=8B3A3A"
+    alt="Top Languages"
+  />
+</p>
+
+
 ### 🔭 Areas of Interest
 
 - Physics: Optics, Electromagnetism, and Mathematical Physics
