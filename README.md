@@ -39,8 +39,7 @@ I enjoy understanding how things work, experimenting with hardware, and using pr
 
 
 
-### 🔭 Areas of Interest
-
+<h3 align="center">⚙️ ENGINEERING INTERESTS</h3>
 - Physics: Optics, Electromagnetism, and Mathematical Physics
 - Programming: Python, C, and C++
 - Embedded Systems: ESP32 and MicroPython
