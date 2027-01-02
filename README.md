@@ -6,11 +6,6 @@
 
 <br/>
 
-# Hey, I'm Sabarno! 👋
-### Physics Undergraduate | Computer Science Enthusiast
-
-<br/>
-
 <p align="center">
   <img src="assets/profile-banner.jpg" width="100%">
 </p>
