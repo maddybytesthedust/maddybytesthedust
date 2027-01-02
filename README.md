@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="./assets/Name_banner.gif"
+       width="100%"
+       alt="Sabarno Deb - Profile Banner">
+</p>
+
+<br/>
+
 # Hey, I'm Sabarno! 👋
 ### Physics Undergraduate | Computer Science Enthusiast
 
