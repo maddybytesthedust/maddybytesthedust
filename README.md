@@ -4,8 +4,6 @@
        alt="Sabarno Deb - Profile Banner">
 </p>
 
-<br/>
-
 <p align="center">
   <img src="assets/Tonyworkingonmark42.jpg" width="100%">
 </p>
