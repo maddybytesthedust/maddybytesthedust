@@ -7,7 +7,7 @@
 <br/>
 
 <p align="center">
-  <img src="assets/profile-banner.jpg" width="100%">
+  <img src="assets/Tonyworkingonmark42.jpg" width="100%">
 </p>
 
 <br/>
